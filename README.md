@@ -159,11 +159,11 @@
 ### 👨‍🏭 Recently Worked On
 
 
+- [andy-takker/andy-takker.github.io](https://github.com/andy-takker/andy-takker.github.io) - Terminal-flavoured personal site: resume, portfolio and services. Markdown-editor look, a real in-page shell, content in YAML, zero build step. Use it as a template ⭐
 - [andy-takker/herdr-claude-accounts](https://github.com/andy-takker/herdr-claude-accounts) - Claude Code account switcher with shared conversation history, settings and usage tracking. Resume work across accounts. Herdr GUI &#43; TUI &#43; standalone CLI. macOS verified; Linux CLI/TUI tested in CI.
 - [andy-takker/opencode-plugin-subagents-sidebar](https://github.com/andy-takker/opencode-plugin-subagents-sidebar) - OpenCode plugin: live subagent status, nested task tracking and clickable session navigation in a collapsible terminal sidebar.
 - [andy-takker/http-deadline](https://github.com/andy-takker/http-deadline) - Reproducible experiments on HTTP timeouts and operation deadlines in Python: retries, semaphore and connection-pool waits, response-body reads, and cancellation. Built with asyncio and aiohttp, with tests, raw data, and timelines.
 - [andy-takker/asyncly](https://github.com/andy-takker/asyncly) - Typed aiohttp HTTP clients &#43; pytest fixtures for realistic mock servers
-- [aldem2k00/rag-reliability](https://github.com/aldem2k00/rag-reliability) - Assessing the Reliability of Responses in RAG Systems @SMILES-2026
 
 
 ### 🔨 Recent Pull Requests
