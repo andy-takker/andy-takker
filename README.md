@@ -9,13 +9,15 @@
   Backend <b>reliability</b>, <b>performance</b> and <b>event-driven systems</b> in <b>Python</b> &amp; <b>Go</b>.<br/>
   I work across architecture, implementation, integration testing and production troubleshooting,<br/>
   and I prefer decisions that can be checked: a benchmark, a failure test, a measured change.<br/>
-  I write about backend engineering on <a href="https://habr.com/ru/users/andy-takker/">Habr</a>.
+  I write about backend engineering on <a href="https://habr.com/ru/users/andy-takker/">Habr</a>.<br/>
+  Resume, projects and services: <a href="https://andy-takker.github.io"><b>andy-takker.github.io</b></a>
 </p>
 
 
 ### 📫 How To Reach Me
 
 <p>
+  <a href="https://andy-takker.github.io"><img alt="Website" src="https://img.shields.io/badge/Website-andy--takker.github.io-2f6f4f?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
   <a href="mailto:sergey.natalenko@mail.ru"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/sergey-natalenko"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://habr.com/ru/users/andy-takker/"><img alt="Habr" src="https://img.shields.io/badge/Habr-65A3BE?style=for-the-badge&logo=habr&logoColor=white"/></a>
